@@ -1,0 +1,185 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Arial', sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #d4eef4 50%, #88cfe0 100%);
+  color: #333;
+    min-height: 100vh;
+}
+
+/* HEADER */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: white;
+  padding: 15px 40px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 18px;
+    color: #001c46;
+    display: flex;
+    align-items: center;
+    text-transform: uppercase;
+    gap: 10px;
+    
+}
+.logo img {
+  height: 60px;
+  margin-right: 10px;
+}
+.user-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.avatar {
+  width: 35px;
+  height: 35px;
+  background: #0d6efd;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* PERFIL */
+.perfil {
+  text-align: center;
+  margin: 40px 20px;
+}
+
+.foto-perfil {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 15px;
+}
+
+.tabs {
+  margin-top: 20px;
+}
+
+.tabs a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: #555;
+  padding-bottom: 5px;
+}
+
+.tabs a.active {
+  border-bottom: 2px solid #0d6efd;
+  font-weight: bold;
+}
+
+
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.05); 
+    margin: 20px;
+}
+
+.card h2 {
+  margin-bottom: 15px;
+  font-size: 18px;
+}
+
+.estado {
+  color: #28a745;
+  font-weight: bold;
+}
+
+.form-container {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #0d6efd;
+}
+
+/* Cards */
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.card h2 {
+  margin-bottom: 15px;
+  color: #333;
+}
+
+/* Inputs */
+label {
+  display: block;
+  margin: 10px 0 5px;
+}
+
+select, input[type="number"] {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 15px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+/* Criterios */
+.criterio {
+  margin-bottom: 15px;
+}
+
+/* Botón */
+.btn {
+  display: inline-block;
+  background: #0d6efd;
+  color: white;
+  padding: 10px 15px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: #084298;
+}
+
+/* Resultado */
+.resultado {
+  text-align: center;
+  font-size: 18px;
+}
+.btn {
+  margin-top: 15px;
+  background: #0d6efd;
+  border: none;
+  padding: 10px 15px;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.btn:hover {
+  background: #084298;
+}
